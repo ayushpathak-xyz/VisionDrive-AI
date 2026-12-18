@@ -1,0 +1,52 @@
+"""
+GTSRB (German Traffic Sign Recognition Benchmark) 43-class labels and meanings.
+Class IDs 0 to 42 match the official GTSRB folder structure (Train/0 ... Train/42).
+"""
+
+NUM_CLASSES = 43
+
+GTSRB_LABELS = {
+    0: {"name": "Speed limit (20km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 20 km/h."},
+    1: {"name": "Speed limit (30km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 30 km/h."},
+    2: {"name": "Speed limit (50km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 50 km/h."},
+    3: {"name": "Speed limit (60km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 60 km/h."},
+    4: {"name": "Speed limit (70km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 70 km/h."},
+    5: {"name": "Speed limit (80km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 80 km/h."},
+    6: {"name": "End of speed limit (80km/h)", "category": "End of Restriction", "meaning": "80 km/h speed restriction has ended."},
+    7: {"name": "Speed limit (100km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 100 km/h."},
+    8: {"name": "Speed limit (120km/h)", "category": "Regulatory Sign", "meaning": "Maximum legal driving speed is 120 km/h."},
+    9: {"name": "No passing", "category": "Regulatory Sign", "meaning": "Overtaking other motor vehicles is prohibited."},
+    10: {"name": "No passing for vehicles over 3.5t", "category": "Regulatory Sign", "meaning": "Heavy vehicles over 3.5 metric tons may not overtake."},
+    11: {"name": "Right-of-way at the next intersection", "category": "Priority Sign", "meaning": "You have priority at the next intersection."},
+    12: {"name": "Priority road", "category": "Priority Sign", "meaning": "You are driving on a priority road."},
+    13: {"name": "Yield", "category": "Priority Sign", "meaning": "Slow down and give way to intersecting traffic."},
+    14: {"name": "Stop", "category": "Regulatory Sign", "meaning": "Come to a complete halt before entering the junction."},
+    15: {"name": "No vehicles", "category": "Regulatory Sign", "meaning": "Entry is prohibited for all vehicles."},
+    16: {"name": "Vehicles over 3.5t prohibited", "category": "Regulatory Sign", "meaning": "Vehicles exceeding 3.5 metric tons are prohibited."},
+    17: {"name": "No entry", "category": "Regulatory Sign", "meaning": "Do not enter; one-way traffic flows in the opposite direction."},
+    18: {"name": "General caution", "category": "Warning Sign", "meaning": "General hazard ahead; drive with caution."},
+    19: {"name": "Dangerous curve to the left", "category": "Warning Sign", "meaning": "Sharp left-hand bend ahead."},
+    20: {"name": "Dangerous curve to the right", "category": "Warning Sign", "meaning": "Sharp right-hand bend ahead."},
+    21: {"name": "Double curve", "category": "Warning Sign", "meaning": "Series of sharp S-bends ahead."},
+    22: {"name": "Bumpy road", "category": "Warning Sign", "meaning": "Uneven road surface or speed humps ahead."},
+    23: {"name": "Slippery road", "category": "Warning Sign", "meaning": "Road surface may be slippery; avoid sudden braking."},
+    24: {"name": "Road narrows on the right", "category": "Warning Sign", "meaning": "Right lane or shoulder narrows ahead."},
+    25: {"name": "Road work", "category": "Warning Sign", "meaning": "Construction or road maintenance zone ahead."},
+    26: {"name": "Traffic signals", "category": "Warning Sign", "meaning": "Traffic light intersection ahead."},
+    27: {"name": "Pedestrians", "category": "Warning Sign", "meaning": "Pedestrian crossing ahead; yield to walkers."},
+    28: {"name": "Children crossing", "category": "Warning Sign", "meaning": "School or playground zone ahead."},
+    29: {"name": "Bicycles crossing", "category": "Warning Sign", "meaning": "Cyclist crossing ahead."},
+    30: {"name": "Beware of ice/snow", "category": "Warning Sign", "meaning": "Freezing or icy road conditions possible ahead."},
+    31: {"name": "Wild animals crossing", "category": "Warning Sign", "meaning": "Wildlife crossing area ahead; stay alert."},
+    32: {"name": "End of all speed and passing limits", "category": "End of Restriction", "meaning": "All prior speed and passing restrictions are lifted."},
+    33: {"name": "Turn right ahead", "category": "Mandatory Sign", "meaning": "Mandatory right turn at the upcoming junction."},
+    34: {"name": "Turn left ahead", "category": "Mandatory Sign", "meaning": "Mandatory left turn at the upcoming junction."},
+    35: {"name": "Ahead only", "category": "Mandatory Sign", "meaning": "Proceed straight ahead only."},
+    36: {"name": "Go straight or right", "category": "Mandatory Sign", "meaning": "Proceed straight ahead or turn right only."},
+    37: {"name": "Go straight or left", "category": "Mandatory Sign", "meaning": "Proceed straight ahead or turn left only."},
+    38: {"name": "Keep right", "category": "Mandatory Sign", "meaning": "Pass obstacles or islands on the right side."},
+    39: {"name": "Keep left", "category": "Mandatory Sign", "meaning": "Pass obstacles or islands on the left side."},
+    40: {"name": "Roundabout mandatory", "category": "Mandatory Sign", "meaning": "Mandatory roundabout ahead; follow circular flow."},
+    41: {"name": "End of no passing", "category": "End of Restriction", "meaning": "Overtaking restriction has ended."},
+    42: {"name": "End of no passing by vehicles over 3.5t", "category": "End of Restriction", "meaning": "Heavy vehicle overtaking restriction has ended."},
+}
