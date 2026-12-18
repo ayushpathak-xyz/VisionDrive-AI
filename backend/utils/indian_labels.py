@@ -1,0 +1,36 @@
+"""
+Metadata for the 30 Indian traffic sign reference classes (01_stop .. 30_roundabout_ahead).
+"""
+
+INDIAN_SIGNS = {
+    0: {"slug": "01_stop", "label": "Stop", "category": "Regulatory Sign", "meaning": "Come to a complete halt at the stop line and yield before entering the junction."},
+    1: {"slug": "02_no_entry", "label": "No Entry", "category": "Regulatory Sign", "meaning": "Do not enter this road; traffic flows exclusively in the opposite direction."},
+    2: {"slug": "03_give_way", "label": "Give Way", "category": "Priority Sign", "meaning": "Slow down and yield right-of-way to vehicles on the intersecting main road."},
+    3: {"slug": "04_all_motor_vehicles_prohibited", "label": "All Motor Vehicles Prohibited", "category": "Regulatory Sign", "meaning": "Entry is prohibited for all motorized vehicles in both directions."},
+    4: {"slug": "05_no_motorcycles", "label": "No Motorcycles", "category": "Regulatory Sign", "meaning": "Two-wheeled motor vehicles (motorcycles/scooters) are not permitted ahead."},
+    5: {"slug": "06_no_bicycles", "label": "No Bicycles", "category": "Regulatory Sign", "meaning": "Bicycles and pedal cycles are prohibited on this roadway."},
+    6: {"slug": "07_no_bullock_carts", "label": "No Bullock Carts", "category": "Regulatory Sign", "meaning": "Animal-drawn bullock carts are prohibited on this road."},
+    7: {"slug": "08_no_heavy_vehicles", "label": "No Heavy Vehicles", "category": "Regulatory Sign", "meaning": "Trucks and heavy goods vehicles are prohibited from entering."},
+    8: {"slug": "09_one_way_traffic", "label": "One-Way Traffic", "category": "Mandatory Sign", "meaning": "Traffic is permitted to move in one direction only as indicated by the arrow."},
+    9: {"slug": "10_no_straight_ahead", "label": "No Straight Ahead", "category": "Regulatory Sign", "meaning": "Proceeding straight ahead is prohibited; turn at the junction."},
+    10: {"slug": "11_no_vehicles_in_both_directions", "label": "No Vehicles in Both Directions", "category": "Regulatory Sign", "meaning": "Road closed to all vehicular traffic from both directions."},
+    11: {"slug": "12_no_left_turn", "label": "No Left Turn", "category": "Regulatory Sign", "meaning": "Turning left at the upcoming intersection is prohibited."},
+    12: {"slug": "13_no_right_turn", "label": "No Right Turn", "category": "Regulatory Sign", "meaning": "Turning right at the upcoming intersection is prohibited."},
+    13: {"slug": "14_no_overtaking", "label": "No Overtaking", "category": "Regulatory Sign", "meaning": "Overtaking other motor vehicles is prohibited until the restriction ends."},
+    14: {"slug": "15_no_u_turn", "label": "No U-Turn", "category": "Regulatory Sign", "meaning": "Making a U-turn is prohibited at this junction or median opening."},
+    15: {"slug": "16_height_limit", "label": "Height Limit", "category": "Regulatory Sign", "meaning": "Vehicles exceeding the posted maximum height are not permitted ahead."},
+    16: {"slug": "17_speed_limit", "label": "Speed Limit", "category": "Regulatory Sign", "meaning": "Do not exceed the posted maximum speed limit on this road stretch."},
+    17: {"slug": "18_weight_limit", "label": "Weight Limit", "category": "Regulatory Sign", "meaning": "Vehicles exceeding the posted gross weight limit are prohibited."},
+    18: {"slug": "19_length_limit", "label": "Length Limit", "category": "Regulatory Sign", "meaning": "Vehicles exceeding the posted maximum length are not permitted."},
+    19: {"slug": "20_no_parking", "label": "No Parking", "category": "Regulatory Sign", "meaning": "Parking vehicles along this section of the road is prohibited."},
+    20: {"slug": "21_horn_prohibited", "label": "Horn Prohibited", "category": "Regulatory Sign", "meaning": "Silent zone ahead (hospital/school/court); do not honk."},
+    21: {"slug": "22_no_pedestrians", "label": "No Pedestrians", "category": "Regulatory Sign", "meaning": "Pedestrian entry is prohibited on this roadway."},
+    22: {"slug": "23_left_curve", "label": "Left Curve", "category": "Warning Sign", "meaning": "Sharp bend to the left ahead; reduce speed before entering the curve."},
+    23: {"slug": "24_right_curve", "label": "Right Curve", "category": "Warning Sign", "meaning": "Sharp bend to the right ahead; reduce speed before entering the curve."},
+    24: {"slug": "25_traffic_signals_ahead", "label": "Traffic Signals Ahead", "category": "Warning Sign", "meaning": "Traffic light intersection ahead; be prepared to stop on amber or red."},
+    25: {"slug": "26_level_crossing_with_barrier_ahead", "label": "Level Crossing with Barrier Ahead", "category": "Warning Sign", "meaning": "Guarded railway level crossing with barrier ahead; slow down and watch for gates."},
+    26: {"slug": "27_uneven_road", "label": "Uneven Road", "category": "Warning Sign", "meaning": "Rough, bumpy, or undulating road surface ahead; drive slowly."},
+    27: {"slug": "28_level_crossing_without_barrier_ahead", "label": "Level Crossing without Barrier Ahead", "category": "Warning Sign", "meaning": "Unguarded railway crossing ahead; stop, look both ways, and cross carefully."},
+    28: {"slug": "29_narrow_bridge", "label": "Narrow Bridge", "category": "Warning Sign", "meaning": "Roadway narrows across a bridge ahead; reduce speed and yield if needed."},
+    29: {"slug": "30_roundabout_ahead", "label": "Roundabout Ahead", "category": "Warning Sign", "meaning": "Circular roundabout junction ahead; slow down and yield to circulating traffic."},
+}
