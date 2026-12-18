@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build outputs
+frontend/dist/
+frontend/.vite/
+
+# Environment & secrets
+.env
+.env.local
+
+# Dataset & large trained artifacts (keep .gitkeep)
+dataset/
+training/dataset/
+*.h5
+!backend/model/.gitkeep
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
